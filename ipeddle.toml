@@ -1,0 +1,11 @@
+# ipeddle build configuration for TapRoom.
+# Build with: export PATH="$HOME/.local/bin:$PATH" && ipeddle build
+
+[app]
+product = "TapRoom"
+bundle-id = "com.speakthepeak.taproom"
+display-name = "TapRoom"
+version = "1.0.6"
+build = "7"
+icon = "Icon.png"
+info-plist = "Info.plist"
